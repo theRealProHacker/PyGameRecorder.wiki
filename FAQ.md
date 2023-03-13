@@ -9,4 +9,4 @@ from pygame_screen_record.ScreenRecorder import add_codec
 add_codec("mp4", "mp4v")
 ```
 
-For more information on why h264 is the default, 
+For more information on why h264 is the default, see [#3](https://github.com/theRealProHacker/PyGameRecorder/issues/3).
